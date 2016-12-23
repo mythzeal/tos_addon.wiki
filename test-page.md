@@ -2,14 +2,14 @@
 * 使用するには **json.lua** が必要
 
 ## <b>cwAPI.util.log(msg)</b>
-### *parameter*
+### *Parameter*
 * `string` *msg* :
     * チャット欄に出力したい文字列
 
-### *return*
+### *Return*
 * (none)
 
-### *description*
+### *Description*
 * `CHAT_SYSTEM`のラッパー関数
 * `CHAT_SYSTEM`と使い方は同じだが、`CHAT_SYSTEM`より多少安全
 * 以下のように使うと楽
@@ -22,7 +22,7 @@ log("debug message.");
 ```
 
 ## <b>cwAPI.json.load(folder, filename, ignoreError)</b>
-### *parameter*
+### *Parameter*
 * `string` *folder* : 
     * 対象フォルダ名
 * `string` *filename* : 
@@ -33,16 +33,16 @@ log("debug message.");
     * **false**を指定するとファイル操作失敗時にエラーメッセージを画面に表示する
     * 通常は**true**で問題ないと思うよ
 
-### *return*
+### *Return*
 * `table` : 
     * json形式文字列を**table型**に変換したもの
 
-### *description*
+### *Description*
 * 指定されたjsonファイルをロードする
 * 戻り値に対するエラーチェック機構はあった方がいいかも
 
 ## <b>cwAPI.json.save(object, folder, filename, simple)</b>
-### *parameter*
+### *Parameter*
 * `table` *object* : 
     * jsonに保存したい情報
 * `string` *folder* : 
@@ -52,11 +52,11 @@ log("debug message.");
     * nilの場合 *folder* と同じ文字列が使用される
 * `???` *simple*: (未使用)
 
-### *return*
+### *Return*
 * `string` : 
     * json形式文字列
 
-### *description*
+### *Description*
 * *object* の中身をjsonファイルに上書き保存する
 * jsonファイルが存在しない場合は作成してくれる
     * ディレクトリは作成してくれないので注意
