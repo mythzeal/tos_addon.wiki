@@ -1,5 +1,5 @@
 # **cwAPI**
-* 使用するにはjson.luaが必要
+* 使用するには **json.lua** が必要
 
 ## <b>cwAPI.util.log(msg)</b>
 ### *parameter*
