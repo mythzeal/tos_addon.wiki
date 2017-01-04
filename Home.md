@@ -2,6 +2,7 @@
 ## 全体
 * RegeneNotice以前のアドオンをAddonManagerJPに登録
     * cwFarmedJPは需要なければやらないかも
+* readme再編
 
 ## NowPlaying
 * ui設定変更
@@ -19,3 +20,5 @@
 * /rn及び/regeneNoticeコマンドのバグ修正 [commit済]
 * イベントシーンでのアイコン非表示
     * やるとしても時間かかりそう
+* 仕様詳細の公開
+    * readmeじゃなくてwikiでやる予定
