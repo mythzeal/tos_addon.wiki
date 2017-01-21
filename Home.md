@@ -27,8 +27,7 @@
 * 特になし
 
 ## RemovePumpRecipe
-* メッセージ修正反映 [commit済]
-* なんか機能追加とかあったらv1.0.1として出す予定
+* recipeとcollectionのオプション分け
 
 ## RegeneNotice
 * イベントシーンでのアイコン非表示
