@@ -4,9 +4,9 @@
 * `imcSound::ISoundObject` の関数などは `imcSound.ISoundObject` を参照すれば見れる
     * `imcSound::ISoundObject` はC++の型なので `userData`型
     * `imcSound.ISoundObject` はluaの型なので `table`型
-* `imcSound.PlayMusic(playlistname, trackno)`
+* `imcSound.PlayMusic(playlistname, playtype)`
     * plaulistnameは`string`型
-    * tracknoは`number`型
+    * playtypeは`number`型 ※この引数変えても特に変化が無い気がする
 
 ### ISoundObject
 * Play()
