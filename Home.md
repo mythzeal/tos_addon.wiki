@@ -12,25 +12,5 @@
 * 特定地域BGM変更
     * まずはサルラスミッション(女神像防衛)あたりから
 
-## DurNotice
-* 表示モード変更の実装
-    * 縦長じゃなくて別の形とか
-
-## NowPlayingJP
-* 廃止予定
-    * なんか元の作者さんも消しちゃったっぽいし
-
-## cwFarmedJP
-* 特になし
-
-## RemovePumpRecipe
-* recipeとcollectionのオプション分け
-
-## RegeneNotice
-* イベントシーンでのアイコン非表示
-    * やるとしても時間かかりそう
-* 仕様詳細の公開
-    * readmeじゃなくてwikiでやる予定
-
 ## TokenNotice
 * おみくじ機能実装
